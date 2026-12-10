@@ -16,7 +16,7 @@ Each report is a Word document. GitHub cannot preview `.docx` files, so download
 
 ## Related repositories
 
-- [Web-Design-and-Development.](https://github.com/Hammad-Ahmed-hk/Web-Design-and-Development.): web design lab tasks
+- [Web-Design-and-Development](https://github.com/Hammad-Ahmed-hk/Web-Design-and-Development): web design lab tasks
 - [My-Portfolio](https://github.com/Hammad-Ahmed-hk/My-Portfolio): personal portfolio site
 
 ## Author
